@@ -1,0 +1,101 @@
+complaint_id,complaint_date,plant,description
+PW-C-0001,2026-11-12,Pune Plant 2 - Bhosari,Setter reported chatter marks on the outer diameter of flange lot 14 on CNC-03; cutting edge on roughing insert showed flaking along the nose radius.
+PW-C-0002,2026-10-14,Pune Plant 1 - Chakan,Operator noticed the hydraulic tailstock pressure gauge fluctuating during finish turning on Lathe-05; two sleeves slipped slightly in the collet.
+PW-C-0003,2026-11-07,Pune Plant 1 - Chakan,Coolant mist extractor tripped on VMC-04 mid-cycle and sump flow dropped; machined aluminium housings showed localized heat tinting.
+PW-C-0004,2026-11-22,Pune Plant 2 - Bhosari,First-off inspection on VMC-02 showed all four bolt-hole coordinates shifted +0.35 mm in X after the morning fixture changeover.
+PW-C-0005,2026-09-08,Pune Plant 1 - Chakan,"High-pitched whining noise heard from the main spindle on HMC-01 above 6,000 RPM, accompanied by concentric waviness on bore walls."
+PW-C-0006,2026-09-16,Pune Plant 1 - Chakan,"During dry-run verification on VMC-07, rapid Z-axis retract moved below the strap clamp height and nicked the top of the riser block."
+PW-C-0007,2026-09-12,Pune Plant 2 - Bhosari,Incoming forged steel blanks from batch RM-408 caused sudden load spikes on roughing passes; bandsaw offcut revealed internal hard spots.
+PW-C-0008,2026-11-15,Pune Plant 1 - Chakan,"Final QC rejected 9 shafts for oversize OD using micrometer M-12, while the shop-floor air gauge read within the green tolerance band."
+PW-C-0009,2026-10-14,Pune Plant 1 - Chakan,Night-shift operator bypassed the side door interlock on Lathe-02 to clear stringy swarf while the chuck was coasting down; supervisor halted the cell.
+PW-C-0010,2026-11-27,Pune Plant 1 - Chakan,Customer returned 12 bracket assemblies from dispatch lot D-88; packing slip did not note which dimension or surface failed.
+PW-C-0011,2026-11-19,Pune Plant 1 - Chakan,Carbide 10 mm end mill snapped inside pocket 2 of manifold block on VMC-01; broken flute fragment struck the enclosure polycarbonate window.
+PW-C-0012,2026-11-06,Pune Plant 1 - Chakan,Workpiece rocked on the vise parallels during heavy face milling on VMC-06; witness marks visible under the rear fixed jaw.
+PW-C-0013,2026-10-04,Pune Plant 3 - Talegaon,Coolant pump motor stalled with a faint electrical burning smell on HMC-02; machine was placed on emergency stop immediately.
+PW-C-0014,2026-11-13,Pune Plant 1 - Chakan,"Tool length offset for T08 was entered as 114.20 mm instead of 141.20 mm after presetter re-zeroing, leaving boss height 27 mm short."
+PW-C-0015,2026-10-17,Pune Plant 1 - Chakan,"Spindle nose temperature climbed to 64 C after two hours of continuous running on VMC-05, causing progressive Z-depth drift on stepped bores."
+PW-C-0016,2026-10-26,Pune Plant 3 - Talegaon,"Post-processor output for the helical chamfer routine omitted the G41 cutter compensation cancel, gouging the exit corner on three plates."
+PW-C-0017,2026-10-14,Pune Plant 2 - Bhosari,Cast iron pump covers from foundry lot F-19 showed subsurface pinholes only after the final 0.5 mm skim cut on Lathe-04.
+PW-C-0018,2026-11-10,Pune Plant 1 - Chakan,"CMM probe stylus tip chipped during morning qualification, yet 15 bearing housings were checked before the error was noticed."
+PW-C-0019,2026-11-08,Pune Plant 2 - Bhosari,"Operator skipped the scheduled air-blast cleaning of the chuck jaws between cycles on Lathe-01, causing 0.18 mm face runout."
+PW-C-0020,2026-10-04,Pune Plant 1 - Chakan,Quality hold tag placed on pallet 7 at final inspection; no defect code or machine number was written on the traveller.
+PW-C-0021,2026-10-18,Pune Plant 3 - Talegaon,Finish boring bar on HMC-03 produced torn threads and built-up edge; insert had exceeded 180 minutes of cutting time.
+PW-C-0022,2026-09-21,Pune Plant 2 - Bhosari,"Pneumatic swing clamp on fixture F-11 failed to lock fully due to a kinked air line, allowing the casting to lift during slotting."
+PW-C-0023,2026-10-15,Pune Plant 3 - Talegaon,Tramp oil buildup and clogged return strainer caused coolant starvation on Grinding-02; operator reported smoke rising from the wheel guard.
+PW-C-0024,2026-11-19,Pune Plant 3 - Talegaon,"Work offset G54 was overwritten instead of G55 during dual-pallet setup on HMC-01, scrapping three valve bodies on pallet B."
+PW-C-0025,2026-09-03,Pune Plant 1 - Chakan,Radial play felt when checking the spindle taper on VMC-03 with a test bar; surface finish Ra degraded from 0.8 to 2.4 microns.
+PW-C-0026,2026-10-27,Pune Plant 3 - Talegaon,"Arc lead-in radius in subroutine O4102 was programmed smaller than the tool radius, triggering an alarm and leaving a step on the contour."
+PW-C-0027,2026-11-04,Pune Plant 2 - Bhosari,"Bright bar stock diameter varied by -0.22 mm along the 3-meter length, causing collet slip during parting-off on Swiss-01."
+PW-C-0028,2026-09-09,Pune Plant 3 - Talegaon,Digital bore gauge BG-09 drifted by +0.04 mm compared to the master setting ring during mid-shift audit.
+PW-C-0029,2026-10-13,Pune Plant 3 - Talegaon,"Trainee operator ran the finishing cycle with the spindle speed override left at 50% and feed at 120%, causing severe surface tearing."
+PW-C-0030,2026-09-01,Pune Plant 2 - Bhosari,Three gearbox covers rejected at receiving inspection by assembly line; complaint note only states visual mismatch.
+PW-C-0031,2026-11-05,Pune Plant 3 - Talegaon,Chipping observed on three consecutive teeth of the 63 mm face mill on VMC-08; loud banging noise heard before operator hit feed hold.
+PW-C-0032,2026-11-18,Pune Plant 2 - Bhosari,"T-slot nut stripped on the rotary table clamp during heavy roughing on HMC-02, shifting the datum pin by 1.2 mm."
+PW-C-0033,2026-11-20,Pune Plant 3 - Talegaon,"Flexible coolant hose split near the turret manifold on Lathe-06, spraying emulsion onto the floor walkway and creating a slip hazard."
+PW-C-0034,2026-10-13,Pune Plant 1 - Chakan,"Sub-spindle Z-zero reference was not re-taught after jaw boring on TurnMill-01, resulting in 0.6 mm thin flange walls."
+PW-C-0035,2026-09-21,Pune Plant 2 - Bhosari,"Intermittent vibration spike logged on spindle accelerometer on VMC-04 during 8,500 RPM pocket finishing."
+PW-C-0036,2026-11-26,Pune Plant 1 - Chakan,Wrong tool call T12 instead of T21 in the main program drove a 16 mm drill into a 10 mm pilot hole on VMC-02.
+PW-C-0037,2026-09-30,Pune Plant 1 - Chakan,Hexagonal brass bar batch B-72 showed longitudinal seams that opened up during thread rolling on Lathe-03.
+PW-C-0038,2026-09-16,Pune Plant 1 - Chakan,Surface roughness tester stylus was not calibrated after battery replacement; parts passed on shop floor failed customer audit.
+PW-C-0039,2026-11-14,Pune Plant 3 - Talegaon,Operator used compressed air without eye shield and blew metal chips toward the adjacent aisle near VMC-05.
+PW-C-0040,2026-09-12,Pune Plant 2 - Bhosari,Batch of 20 spacer rings quarantined in hold cage; shift handover log has no entry explaining the rejection.
+PW-C-0041,2026-10-29,Pune Plant 1 - Chakan,Tap broke inside M8 blind hole on VMC-06; flutes were packed with dry aluminium chips.
+PW-C-0042,2026-11-28,Pune Plant 2 - Bhosari,"Fixture locating dowel pin on jig J-04 was worn oval, allowing rotational play of 0.4 degrees on milled slots."
+PW-C-0043,2026-11-03,Pune Plant 2 - Bhosari,Coolant concentration measured below 3% on refractometer check at Lathe-05; fresh machined steel bores developed rust spots within two hours.
+PW-C-0044,2026-09-24,Pune Plant 3 - Talegaon,"Operator entered wear offset +0.50 mm instead of -0.50 mm on finish turning tool T04, cutting 10 shafts undersize."
+PW-C-0045,2026-11-07,Pune Plant 2 - Bhosari,Burning rubber smell noticed near the spindle belt drive housing on VMC-01; machine shut down for maintenance check.
+PW-C-0046,2026-09-05,Pune Plant 3 - Talegaon,"Feedrate on the plunge move in operation 30 was programmed at 1,800 mm/min instead of 180 mm/min, overloading the Z-axis servo."
+PW-C-0047,2026-11-14,Pune Plant 3 - Talegaon,Sand inclusions found inside the internal oil gallery of 6 aluminium die-castings during pressure-test machining.
+PW-C-0048,2026-10-23,Pune Plant 3 - Talegaon,"Height gauge zero on granite surface plate C had a 0.15 mm burr under the base, skewing all morning flatness checks."
+PW-C-0049,2026-10-29,Pune Plant 2 - Bhosari,Safety light curtain on robotic loader R-02 was taped over with cardboard during sensor alignment and left active for two cycles.
+PW-C-0050,2026-09-26,Pune Plant 2 - Bhosari,Internal audit flagged two crates of finished pins as non-conforming; root details were not attached to the ERP ticket.
+PW-C-0051,2026-10-21,Pune Plant 2 - Bhosari,Severe flank wear on CNMG insert after machining 40 stainless steel hubs on Lathe-04; dimensional growth of +0.09 mm.
+PW-C-0052,2026-10-11,Pune Plant 3 - Talegaon,"Hydraulic fixture hose burst at the manifold fitting on HMC-03, spraying oil inside the enclosure and dropping clamping force to zero."
+PW-C-0053,2026-09-20,Pune Plant 2 - Bhosari,"Coolant chiller unit displayed high-temperature fault E-14 on VMC-07, causing thermal expansion of the workpiece."
+PW-C-0054,2026-11-06,Pune Plant 2 - Bhosari,Rotary fourth-axis A0 home position was off by 0.25 degrees after power outage recovery on VMC-03.
+PW-C-0055,2026-10-17,Pune Plant 3 - Talegaon,Grinding spindle bearings ran hot with audible knocking on Grinding-01; operator pressed emergency stop.
+PW-C-0056,2026-09-14,Pune Plant 1 - Chakan,Missing M05 spindle stop before tool change macro in custom G-code block caused tool changer arm jam on HMC-01.
+PW-C-0057,2026-11-03,Pune Plant 2 - Bhosari,"Raw billet batch S-309 had excessive mill scale, causing premature abrasive wear on the first roughing pass."
+PW-C-0058,2026-10-08,Pune Plant 1 - Chakan,"Go/No-Go thread plug gauge for M12x1.5 had worn lead threads, accepting oversized tapped holes for half a shift."
+PW-C-0059,2026-11-29,Pune Plant 3 - Talegaon,Operator left the chuck key in the manual three-jaw chuck on Lathe-07 during setup check; caught by line lead before start.
+PW-C-0060,2026-09-25,Pune Plant 2 - Bhosari,Assembly team returned 8 actuator bodies; note says fitment issue without specifying bore or face.
+PW-C-0061,2026-11-16,Pune Plant 3 - Talegaon,Solid carbide drill tip fractured on entry into angled boss on VMC-02; loud crack heard through the enclosure.
+PW-C-0062,2026-10-23,Pune Plant 1 - Chakan,"Vise jaw bolts on station 2 of VMC-05 backed out mid-run, allowing the billet to eject against the front door."
+PW-C-0063,2026-10-06,Pune Plant 3 - Talegaon,Blocked return filter on HMC-02 caused coolant tank overflow around the electrical cabinet base.
+PW-C-0064,2026-11-27,Pune Plant 3 - Talegaon,"Tool overhang was set 25 mm longer than the setup sheet on VMC-08, inducing severe deflection on deep pockets."
+PW-C-0065,2026-11-20,Pune Plant 3 - Talegaon,Spindle drawbar failed to clamp toolholder tightly on VMC-04; taper showed fretting marks and tool pulled out 1.5 mm.
+PW-C-0066,2026-10-01,Pune Plant 3 - Talegaon,Cutter path for pocket 4 stepped outside the boundary wall due to incorrect stock-to-leave sign in CAM export.
+PW-C-0067,2026-09-08,Pune Plant 3 - Talegaon,"Heat-treated 42CrMo4 forgings arrived at 38 HRC instead of 28–32 HRC, causing rapid insert cratering."
+PW-C-0068,2026-10-21,Pune Plant 1 - Chakan,"Vernier caliper jaw tips were visibly bent on inspection bench 2, leading to inconsistent groove width readings."
+PW-C-0069,2026-10-30,Pune Plant 3 - Talegaon,Operator cleared a jammed chip conveyor with bare hands while the auger motor was still enabled in manual mode.
+PW-C-0070,2026-09-08,Pune Plant 2 - Bhosari,Sixteen turned collars placed on red tag table; no measurement sheet or operator comment was logged.
+PW-C-0071,2026-10-01,Pune Plant 1 - Chakan,Micro-chipping on CBN finish insert on Lathe-02 left spiral scratch lines across the bearing journal.
+PW-C-0072,2026-10-31,Pune Plant 3 - Talegaon,"Vacuum chuck seal leaked on thin-plate milling fixture F-08, causing the sheet to lift and vibrate."
+PW-C-0073,2026-09-08,Pune Plant 3 - Talegaon,Mist collector clogged on Lathe-06; dense coolant smoke escaped when the operator opened the sliding door.
+PW-C-0074,2026-09-24,Pune Plant 2 - Bhosari,Workpiece datum shifted after operator restarted from line N120 without re-calling G54 offset.
+PW-C-0075,2026-09-16,Pune Plant 3 - Talegaon,"Main spindle belt slipped under heavy cut on Lathe-01, leaving stalled tool marks and a hot belt odour."
+PW-C-0076,2026-09-14,Pune Plant 3 - Talegaon,"Programmed peck-drilling cycle G83 used R-plane below the boss top face, crashing the drill tip on rapid approach."
+PW-C-0077,2026-10-26,Pune Plant 2 - Bhosari,"Aluminium extrusion stock Lot E-118 had bowed bars exceeding 1.5 mm per meter, causing bar-feeder whip."
+PW-C-0078,2026-11-23,Pune Plant 2 - Bhosari,"Optical comparator lens had loose calibration reticle, causing false rejection of chamfer angles."
+PW-C-0079,2026-09-30,Pune Plant 2 - Bhosari,Operator disabled coolant interlock switch to run a dry visual check and forgot to re-enable it for production.
+PW-C-0080,2026-11-02,Pune Plant 3 - Talegaon,Five valve spools rejected at final packing; inspection note only mentions cosmetic concern.
+PW-C-0081,2026-10-20,Pune Plant 1 - Chakan,"Ball-nose end mill wore flat at the tip during 3D mold finishing on VMC-06, leaving scallops above spec."
+PW-C-0082,2026-11-10,Pune Plant 2 - Bhosari,Clamp strap heel block slipped off the step block on VMC-01; part shifted and broke the finishing cutter.
+PW-C-0083,2026-11-26,Pune Plant 3 - Talegaon,Coolant pump cavitation noise reported on HMC-03; nozzle stream pulsed and caused thermal cracking on carbide tips.
+PW-C-0084,2026-11-19,Pune Plant 2 - Bhosari,"Z-axis tool setter probe was bumped during cleaning and not re-calibrated, shifting all tool lengths by -0.40 mm."
+PW-C-0085,2026-11-25,Pune Plant 2 - Bhosari,Spindle bearing grease seal leaked oil onto the workpiece on VMC-02; spindle emitted a rhythmic rumble.
+PW-C-0086,2026-11-23,Pune Plant 2 - Bhosari,Incorrect mirror-image G-code toggle left the left-hand bracket holes mirrored on the right-hand part.
+PW-C-0087,2026-09-23,Pune Plant 1 - Chakan,Cold-drawn steel tubes from supplier Lot T-55 had uneven wall eccentricity of 0.45 mm.
+PW-C-0088,2026-10-26,Pune Plant 1 - Chakan,Air-micrometer setting master was dropped on the floor and used without re-verification against the lab master.
+PW-C-0089,2026-10-10,Pune Plant 2 - Bhosari,"Operator stacked finished precision shafts directly without plastic sleeves, causing handling dings."
+PW-C-0090,2026-09-21,Pune Plant 1 - Chakan,Nine housings flagged in morning MRB meeting; traveller lacks machine ID and symptom description.
+PW-C-0091,2026-09-14,Pune Plant 2 - Bhosari,Insert pocket screw sheared on 50 mm shoulder mill on VMC-05; insert flew off inside the cutting chamber.
+PW-C-0092,2026-09-21,Pune Plant 1 - Chakan,"Soft jaws on Lathe-03 were bored 0.3 mm oversize, causing triangular lobing under clamping pressure."
+PW-C-0093,2026-11-10,Pune Plant 3 - Talegaon,Coolant sump bacteria growth produced strong foul odour and foam overflow on VMC-08.
+PW-C-0094,2026-11-27,Pune Plant 1 - Chakan,"Fixture base plate was mounted without removing a 0.2 mm swarf chip under the locating pad, tilting the part."
+PW-C-0095,2026-09-24,Pune Plant 2 - Bhosari,High-speed spindle on VMC-07 tripped on over-current alarm during light finishing; bearing housing felt hot to touch.
+PW-C-0096,2026-10-20,Pune Plant 2 - Bhosari,"Subroutine loop counter in O2205 ran 6 passes instead of 5, milling the slot 2 mm deeper than drawing."
+PW-C-0097,2026-11-23,Pune Plant 2 - Bhosari,Bronze bush castings from Batch BR-09 contained hard slag pockets that chipped two boring inserts.
+PW-C-0098,2026-10-24,Pune Plant 2 - Bhosari,"Coordinate measuring machine room AC failed, raising ambient temperature to 29 C during aluminium part inspection."
+PW-C-0099,2026-11-06,Pune Plant 2 - Bhosari,Operator skipped first-piece dimensional sign-off on Lathe-04 and ran 25 parts with an unverified offset.
+PW-C-0100,2026-11-19,Pune Plant 1 - Chakan,Customer quality alert received for Lot L-904; initial email states parts failed fit check with no further details.

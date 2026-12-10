@@ -1,0 +1,605 @@
+{
+  "run_id": "RUN-20261210-TEST",
+  "complaints": [
+    {
+      "complaint_id": "PW-C-0001",
+      "complaint_date": "2026-11-12",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Setter reported chatter marks on the outer diameter of flange lot 14 on CNC-03; cutting edge on roughing insert showed flaking along the nose radius."
+    },
+    {
+      "complaint_id": "PW-C-0002",
+      "complaint_date": "2026-10-14",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Operator noticed the hydraulic tailstock pressure gauge fluctuating during finish turning on Lathe-05; two sleeves slipped slightly in the collet."
+    },
+    {
+      "complaint_id": "PW-C-0003",
+      "complaint_date": "2026-11-07",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Coolant mist extractor tripped on VMC-04 mid-cycle and sump flow dropped; machined aluminium housings showed localized heat tinting."
+    },
+    {
+      "complaint_id": "PW-C-0004",
+      "complaint_date": "2026-11-22",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "First-off inspection on VMC-02 showed all four bolt-hole coordinates shifted +0.35 mm in X after the morning fixture changeover."
+    },
+    {
+      "complaint_id": "PW-C-0005",
+      "complaint_date": "2026-09-08",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "High-pitched whining noise heard from the main spindle on HMC-01 above 6,000 RPM, accompanied by concentric waviness on bore walls."
+    },
+    {
+      "complaint_id": "PW-C-0006",
+      "complaint_date": "2026-09-16",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "During dry-run verification on VMC-07, rapid Z-axis retract moved below the strap clamp height and nicked the top of the riser block."
+    },
+    {
+      "complaint_id": "PW-C-0007",
+      "complaint_date": "2026-09-12",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Incoming forged steel blanks from batch RM-408 caused sudden load spikes on roughing passes; bandsaw offcut revealed internal hard spots."
+    },
+    {
+      "complaint_id": "PW-C-0008",
+      "complaint_date": "2026-11-15",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Final QC rejected 9 shafts for oversize OD using micrometer M-12, while the shop-floor air gauge read within the green tolerance band."
+    },
+    {
+      "complaint_id": "PW-C-0009",
+      "complaint_date": "2026-10-14",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Night-shift operator bypassed the side door interlock on Lathe-02 to clear stringy swarf while the chuck was coasting down; supervisor halted the cell."
+    },
+    {
+      "complaint_id": "PW-C-0010",
+      "complaint_date": "2026-11-27",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Customer returned 12 bracket assemblies from dispatch lot D-88; packing slip did not note which dimension or surface failed."
+    },
+    {
+      "complaint_id": "PW-C-0011",
+      "complaint_date": "2026-11-19",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Carbide 10 mm end mill snapped inside pocket 2 of manifold block on VMC-01; broken flute fragment struck the enclosure polycarbonate window."
+    },
+    {
+      "complaint_id": "PW-C-0012",
+      "complaint_date": "2026-11-06",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Workpiece rocked on the vise parallels during heavy face milling on VMC-06; witness marks visible under the rear fixed jaw."
+    },
+    {
+      "complaint_id": "PW-C-0013",
+      "complaint_date": "2026-10-04",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Coolant pump motor stalled with a faint electrical burning smell on HMC-02; machine was placed on emergency stop immediately."
+    },
+    {
+      "complaint_id": "PW-C-0014",
+      "complaint_date": "2026-11-13",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Tool length offset for T08 was entered as 114.20 mm instead of 141.20 mm after presetter re-zeroing, leaving boss height 27 mm short."
+    },
+    {
+      "complaint_id": "PW-C-0015",
+      "complaint_date": "2026-10-17",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Spindle nose temperature climbed to 64 C after two hours of continuous running on VMC-05, causing progressive Z-depth drift on stepped bores."
+    },
+    {
+      "complaint_id": "PW-C-0016",
+      "complaint_date": "2026-10-26",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Post-processor output for the helical chamfer routine omitted the G41 cutter compensation cancel, gouging the exit corner on three plates."
+    },
+    {
+      "complaint_id": "PW-C-0017",
+      "complaint_date": "2026-10-14",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Cast iron pump covers from foundry lot F-19 showed subsurface pinholes only after the final 0.5 mm skim cut on Lathe-04."
+    },
+    {
+      "complaint_id": "PW-C-0018",
+      "complaint_date": "2026-11-10",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "CMM probe stylus tip chipped during morning qualification, yet 15 bearing housings were checked before the error was noticed."
+    },
+    {
+      "complaint_id": "PW-C-0019",
+      "complaint_date": "2026-11-08",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Operator skipped the scheduled air-blast cleaning of the chuck jaws between cycles on Lathe-01, causing 0.18 mm face runout."
+    },
+    {
+      "complaint_id": "PW-C-0020",
+      "complaint_date": "2026-10-04",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Quality hold tag placed on pallet 7 at final inspection; no defect code or machine number was written on the traveller."
+    },
+    {
+      "complaint_id": "PW-C-0021",
+      "complaint_date": "2026-10-18",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Finish boring bar on HMC-03 produced torn threads and built-up edge; insert had exceeded 180 minutes of cutting time."
+    },
+    {
+      "complaint_id": "PW-C-0022",
+      "complaint_date": "2026-09-21",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Pneumatic swing clamp on fixture F-11 failed to lock fully due to a kinked air line, allowing the casting to lift during slotting."
+    },
+    {
+      "complaint_id": "PW-C-0023",
+      "complaint_date": "2026-10-15",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Tramp oil buildup and clogged return strainer caused coolant starvation on Grinding-02; operator reported smoke rising from the wheel guard."
+    },
+    {
+      "complaint_id": "PW-C-0024",
+      "complaint_date": "2026-11-19",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Work offset G54 was overwritten instead of G55 during dual-pallet setup on HMC-01, scrapping three valve bodies on pallet B."
+    },
+    {
+      "complaint_id": "PW-C-0025",
+      "complaint_date": "2026-09-03",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Radial play felt when checking the spindle taper on VMC-03 with a test bar; surface finish Ra degraded from 0.8 to 2.4 microns."
+    },
+    {
+      "complaint_id": "PW-C-0026",
+      "complaint_date": "2026-10-27",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Arc lead-in radius in subroutine O4102 was programmed smaller than the tool radius, triggering an alarm and leaving a step on the contour."
+    },
+    {
+      "complaint_id": "PW-C-0027",
+      "complaint_date": "2026-11-04",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Bright bar stock diameter varied by -0.22 mm along the 3-meter length, causing collet slip during parting-off on Swiss-01."
+    },
+    {
+      "complaint_id": "PW-C-0028",
+      "complaint_date": "2026-09-09",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Digital bore gauge BG-09 drifted by +0.04 mm compared to the master setting ring during mid-shift audit."
+    },
+    {
+      "complaint_id": "PW-C-0029",
+      "complaint_date": "2026-10-13",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Trainee operator ran the finishing cycle with the spindle speed override left at 50% and feed at 120%, causing severe surface tearing."
+    },
+    {
+      "complaint_id": "PW-C-0030",
+      "complaint_date": "2026-09-01",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Three gearbox covers rejected at receiving inspection by assembly line; complaint note only states visual mismatch."
+    },
+    {
+      "complaint_id": "PW-C-0031",
+      "complaint_date": "2026-11-05",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Chipping observed on three consecutive teeth of the 63 mm face mill on VMC-08; loud banging noise heard before operator hit feed hold."
+    },
+    {
+      "complaint_id": "PW-C-0032",
+      "complaint_date": "2026-11-18",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "T-slot nut stripped on the rotary table clamp during heavy roughing on HMC-02, shifting the datum pin by 1.2 mm."
+    },
+    {
+      "complaint_id": "PW-C-0033",
+      "complaint_date": "2026-11-20",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Flexible coolant hose split near the turret manifold on Lathe-06, spraying emulsion onto the floor walkway and creating a slip hazard."
+    },
+    {
+      "complaint_id": "PW-C-0034",
+      "complaint_date": "2026-10-13",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Sub-spindle Z-zero reference was not re-taught after jaw boring on TurnMill-01, resulting in 0.6 mm thin flange walls."
+    },
+    {
+      "complaint_id": "PW-C-0035",
+      "complaint_date": "2026-09-21",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Intermittent vibration spike logged on spindle accelerometer on VMC-04 during 8,500 RPM pocket finishing."
+    },
+    {
+      "complaint_id": "PW-C-0036",
+      "complaint_date": "2026-11-26",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Wrong tool call T12 instead of T21 in the main program drove a 16 mm drill into a 10 mm pilot hole on VMC-02."
+    },
+    {
+      "complaint_id": "PW-C-0037",
+      "complaint_date": "2026-09-30",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Hexagonal brass bar batch B-72 showed longitudinal seams that opened up during thread rolling on Lathe-03."
+    },
+    {
+      "complaint_id": "PW-C-0038",
+      "complaint_date": "2026-09-16",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Surface roughness tester stylus was not calibrated after battery replacement; parts passed on shop floor failed customer audit."
+    },
+    {
+      "complaint_id": "PW-C-0039",
+      "complaint_date": "2026-11-14",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Operator used compressed air without eye shield and blew metal chips toward the adjacent aisle near VMC-05."
+    },
+    {
+      "complaint_id": "PW-C-0040",
+      "complaint_date": "2026-09-12",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Batch of 20 spacer rings quarantined in hold cage; shift handover log has no entry explaining the rejection."
+    },
+    {
+      "complaint_id": "PW-C-0041",
+      "complaint_date": "2026-10-29",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Tap broke inside M8 blind hole on VMC-06; flutes were packed with dry aluminium chips."
+    },
+    {
+      "complaint_id": "PW-C-0042",
+      "complaint_date": "2026-11-28",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Fixture locating dowel pin on jig J-04 was worn oval, allowing rotational play of 0.4 degrees on milled slots."
+    },
+    {
+      "complaint_id": "PW-C-0043",
+      "complaint_date": "2026-11-03",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Coolant concentration measured below 3% on refractometer check at Lathe-05; fresh machined steel bores developed rust spots within two hours."
+    },
+    {
+      "complaint_id": "PW-C-0044",
+      "complaint_date": "2026-09-24",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Operator entered wear offset +0.50 mm instead of -0.50 mm on finish turning tool T04, cutting 10 shafts undersize."
+    },
+    {
+      "complaint_id": "PW-C-0045",
+      "complaint_date": "2026-11-07",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Burning rubber smell noticed near the spindle belt drive housing on VMC-01; machine shut down for maintenance check."
+    },
+    {
+      "complaint_id": "PW-C-0046",
+      "complaint_date": "2026-09-05",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Feedrate on the plunge move in operation 30 was programmed at 1,800 mm/min instead of 180 mm/min, overloading the Z-axis servo."
+    },
+    {
+      "complaint_id": "PW-C-0047",
+      "complaint_date": "2026-11-14",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Sand inclusions found inside the internal oil gallery of 6 aluminium die-castings during pressure-test machining."
+    },
+    {
+      "complaint_id": "PW-C-0048",
+      "complaint_date": "2026-10-23",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Height gauge zero on granite surface plate C had a 0.15 mm burr under the base, skewing all morning flatness checks."
+    },
+    {
+      "complaint_id": "PW-C-0049",
+      "complaint_date": "2026-10-29",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Safety light curtain on robotic loader R-02 was taped over with cardboard during sensor alignment and left active for two cycles."
+    },
+    {
+      "complaint_id": "PW-C-0050",
+      "complaint_date": "2026-09-26",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Internal audit flagged two crates of finished pins as non-conforming; root details were not attached to the ERP ticket."
+    },
+    {
+      "complaint_id": "PW-C-0051",
+      "complaint_date": "2026-10-21",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Severe flank wear on CNMG insert after machining 40 stainless steel hubs on Lathe-04; dimensional growth of +0.09 mm."
+    },
+    {
+      "complaint_id": "PW-C-0052",
+      "complaint_date": "2026-10-11",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Hydraulic fixture hose burst at the manifold fitting on HMC-03, spraying oil inside the enclosure and dropping clamping force to zero."
+    },
+    {
+      "complaint_id": "PW-C-0053",
+      "complaint_date": "2026-09-20",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Coolant chiller unit displayed high-temperature fault E-14 on VMC-07, causing thermal expansion of the workpiece."
+    },
+    {
+      "complaint_id": "PW-C-0054",
+      "complaint_date": "2026-11-06",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Rotary fourth-axis A0 home position was off by 0.25 degrees after power outage recovery on VMC-03."
+    },
+    {
+      "complaint_id": "PW-C-0055",
+      "complaint_date": "2026-10-17",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Grinding spindle bearings ran hot with audible knocking on Grinding-01; operator pressed emergency stop."
+    },
+    {
+      "complaint_id": "PW-C-0056",
+      "complaint_date": "2026-09-14",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Missing M05 spindle stop before tool change macro in custom G-code block caused tool changer arm jam on HMC-01."
+    },
+    {
+      "complaint_id": "PW-C-0057",
+      "complaint_date": "2026-11-03",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Raw billet batch S-309 had excessive mill scale, causing premature abrasive wear on the first roughing pass."
+    },
+    {
+      "complaint_id": "PW-C-0058",
+      "complaint_date": "2026-10-08",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Go/No-Go thread plug gauge for M12x1.5 had worn lead threads, accepting oversized tapped holes for half a shift."
+    },
+    {
+      "complaint_id": "PW-C-0059",
+      "complaint_date": "2026-11-29",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Operator left the chuck key in the manual three-jaw chuck on Lathe-07 during setup check; caught by line lead before start."
+    },
+    {
+      "complaint_id": "PW-C-0060",
+      "complaint_date": "2026-09-25",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Assembly team returned 8 actuator bodies; note says fitment issue without specifying bore or face."
+    },
+    {
+      "complaint_id": "PW-C-0061",
+      "complaint_date": "2026-11-16",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Solid carbide drill tip fractured on entry into angled boss on VMC-02; loud crack heard through the enclosure."
+    },
+    {
+      "complaint_id": "PW-C-0062",
+      "complaint_date": "2026-10-23",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Vise jaw bolts on station 2 of VMC-05 backed out mid-run, allowing the billet to eject against the front door."
+    },
+    {
+      "complaint_id": "PW-C-0063",
+      "complaint_date": "2026-10-06",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Blocked return filter on HMC-02 caused coolant tank overflow around the electrical cabinet base."
+    },
+    {
+      "complaint_id": "PW-C-0064",
+      "complaint_date": "2026-11-27",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Tool overhang was set 25 mm longer than the setup sheet on VMC-08, inducing severe deflection on deep pockets."
+    },
+    {
+      "complaint_id": "PW-C-0065",
+      "complaint_date": "2026-11-20",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Spindle drawbar failed to clamp toolholder tightly on VMC-04; taper showed fretting marks and tool pulled out 1.5 mm."
+    },
+    {
+      "complaint_id": "PW-C-0066",
+      "complaint_date": "2026-10-01",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Cutter path for pocket 4 stepped outside the boundary wall due to incorrect stock-to-leave sign in CAM export."
+    },
+    {
+      "complaint_id": "PW-C-0067",
+      "complaint_date": "2026-09-08",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Heat-treated 42CrMo4 forgings arrived at 38 HRC instead of 28–32 HRC, causing rapid insert cratering."
+    },
+    {
+      "complaint_id": "PW-C-0068",
+      "complaint_date": "2026-10-21",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Vernier caliper jaw tips were visibly bent on inspection bench 2, leading to inconsistent groove width readings."
+    },
+    {
+      "complaint_id": "PW-C-0069",
+      "complaint_date": "2026-10-30",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Operator cleared a jammed chip conveyor with bare hands while the auger motor was still enabled in manual mode."
+    },
+    {
+      "complaint_id": "PW-C-0070",
+      "complaint_date": "2026-09-08",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Sixteen turned collars placed on red tag table; no measurement sheet or operator comment was logged."
+    },
+    {
+      "complaint_id": "PW-C-0071",
+      "complaint_date": "2026-10-01",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Micro-chipping on CBN finish insert on Lathe-02 left spiral scratch lines across the bearing journal."
+    },
+    {
+      "complaint_id": "PW-C-0072",
+      "complaint_date": "2026-10-31",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Vacuum chuck seal leaked on thin-plate milling fixture F-08, causing the sheet to lift and vibrate."
+    },
+    {
+      "complaint_id": "PW-C-0073",
+      "complaint_date": "2026-09-08",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Mist collector clogged on Lathe-06; dense coolant smoke escaped when the operator opened the sliding door."
+    },
+    {
+      "complaint_id": "PW-C-0074",
+      "complaint_date": "2026-09-24",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Workpiece datum shifted after operator restarted from line N120 without re-calling G54 offset."
+    },
+    {
+      "complaint_id": "PW-C-0075",
+      "complaint_date": "2026-09-16",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Main spindle belt slipped under heavy cut on Lathe-01, leaving stalled tool marks and a hot belt odour."
+    },
+    {
+      "complaint_id": "PW-C-0076",
+      "complaint_date": "2026-09-14",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Programmed peck-drilling cycle G83 used R-plane below the boss top face, crashing the drill tip on rapid approach."
+    },
+    {
+      "complaint_id": "PW-C-0077",
+      "complaint_date": "2026-10-26",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Aluminium extrusion stock Lot E-118 had bowed bars exceeding 1.5 mm per meter, causing bar-feeder whip."
+    },
+    {
+      "complaint_id": "PW-C-0078",
+      "complaint_date": "2026-11-23",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Optical comparator lens had loose calibration reticle, causing false rejection of chamfer angles."
+    },
+    {
+      "complaint_id": "PW-C-0079",
+      "complaint_date": "2026-09-30",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Operator disabled coolant interlock switch to run a dry visual check and forgot to re-enable it for production."
+    },
+    {
+      "complaint_id": "PW-C-0080",
+      "complaint_date": "2026-11-02",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Five valve spools rejected at final packing; inspection note only mentions cosmetic concern."
+    },
+    {
+      "complaint_id": "PW-C-0081",
+      "complaint_date": "2026-10-20",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Ball-nose end mill wore flat at the tip during 3D mold finishing on VMC-06, leaving scallops above spec."
+    },
+    {
+      "complaint_id": "PW-C-0082",
+      "complaint_date": "2026-11-10",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Clamp strap heel block slipped off the step block on VMC-01; part shifted and broke the finishing cutter."
+    },
+    {
+      "complaint_id": "PW-C-0083",
+      "complaint_date": "2026-11-26",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Coolant pump cavitation noise reported on HMC-03; nozzle stream pulsed and caused thermal cracking on carbide tips."
+    },
+    {
+      "complaint_id": "PW-C-0084",
+      "complaint_date": "2026-11-19",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Z-axis tool setter probe was bumped during cleaning and not re-calibrated, shifting all tool lengths by -0.40 mm."
+    },
+    {
+      "complaint_id": "PW-C-0085",
+      "complaint_date": "2026-11-25",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Spindle bearing grease seal leaked oil onto the workpiece on VMC-02; spindle emitted a rhythmic rumble."
+    },
+    {
+      "complaint_id": "PW-C-0086",
+      "complaint_date": "2026-11-23",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Incorrect mirror-image G-code toggle left the left-hand bracket holes mirrored on the right-hand part."
+    },
+    {
+      "complaint_id": "PW-C-0087",
+      "complaint_date": "2026-09-23",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Cold-drawn steel tubes from supplier Lot T-55 had uneven wall eccentricity of 0.45 mm."
+    },
+    {
+      "complaint_id": "PW-C-0088",
+      "complaint_date": "2026-10-26",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Air-micrometer setting master was dropped on the floor and used without re-verification against the lab master."
+    },
+    {
+      "complaint_id": "PW-C-0089",
+      "complaint_date": "2026-10-10",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Operator stacked finished precision shafts directly without plastic sleeves, causing handling dings."
+    },
+    {
+      "complaint_id": "PW-C-0090",
+      "complaint_date": "2026-09-21",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Nine housings flagged in morning MRB meeting; traveller lacks machine ID and symptom description."
+    },
+    {
+      "complaint_id": "PW-C-0091",
+      "complaint_date": "2026-09-14",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Insert pocket screw sheared on 50 mm shoulder mill on VMC-05; insert flew off inside the cutting chamber."
+    },
+    {
+      "complaint_id": "PW-C-0092",
+      "complaint_date": "2026-09-21",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Soft jaws on Lathe-03 were bored 0.3 mm oversize, causing triangular lobing under clamping pressure."
+    },
+    {
+      "complaint_id": "PW-C-0093",
+      "complaint_date": "2026-11-10",
+      "plant": "Pune Plant 3 - Talegaon",
+      "description": "Coolant sump bacteria growth produced strong foul odour and foam overflow on VMC-08."
+    },
+    {
+      "complaint_id": "PW-C-0094",
+      "complaint_date": "2026-11-27",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Fixture base plate was mounted without removing a 0.2 mm swarf chip under the locating pad, tilting the part."
+    },
+    {
+      "complaint_id": "PW-C-0095",
+      "complaint_date": "2026-09-24",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "High-speed spindle on VMC-07 tripped on over-current alarm during light finishing; bearing housing felt hot to touch."
+    },
+    {
+      "complaint_id": "PW-C-0096",
+      "complaint_date": "2026-10-20",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Subroutine loop counter in O2205 ran 6 passes instead of 5, milling the slot 2 mm deeper than drawing."
+    },
+    {
+      "complaint_id": "PW-C-0097",
+      "complaint_date": "2026-11-23",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Bronze bush castings from Batch BR-09 contained hard slag pockets that chipped two boring inserts."
+    },
+    {
+      "complaint_id": "PW-C-0098",
+      "complaint_date": "2026-10-24",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Coordinate measuring machine room AC failed, raising ambient temperature to 29 C during aluminium part inspection."
+    },
+    {
+      "complaint_id": "PW-C-0099",
+      "complaint_date": "2026-11-06",
+      "plant": "Pune Plant 2 - Bhosari",
+      "description": "Operator skipped first-piece dimensional sign-off on Lathe-04 and ran 25 parts with an unverified offset."
+    },
+    {
+      "complaint_id": "PW-C-0100",
+      "complaint_date": "2026-11-19",
+      "plant": "Pune Plant 1 - Chakan",
+      "description": "Customer quality alert received for Lot L-904; initial email states parts failed fit check with no further details."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python Virtual Environments & Cache
+.venv/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Runtime State
+backend/data/runtime_state.json
+backend/data/runtime_state.tmp
+
+# Node / Frontend Build
+dashboard/node_modules/
+dashboard/dist/
+
+# macOS Finder / System Artifacts
+.DS_Store
+Icon?
+Icon
